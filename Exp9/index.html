@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Form</title>
+    
+</head>
+<body>
+    <h2>Student Information Form</h2>
+
+    <form id="studentForm" onsubmit="return validateForm()">
+        <label>Name:</label><br>
+        <input type="text" id="name" placeholder="Enter your name"><br>
+        <span id="nameError" class="error"></span><br>
+
+        <label>Address:</label><br>
+        <textarea id="address" placeholder="Enter your address"></textarea><br>
+        <span id="addressError" class="error"></span><br>
+
+        <label>City:</label><br>
+        <input type="text" id="city" placeholder="Enter your city"><br>
+        <span id="cityError" class="error"></span><br>
+
+        <label>State:</label><br>
+        <input type="text" id="state" placeholder="Enter your state"><br>
+        <span id="stateError" class="error"></span><br>
+
+        <label>Gender:</label><br>
+        <input type="text" id="gender" placeholder="Enter Male or Female"><br>
+        <span id="genderError" class="error"></span><br>
+
+        <label>Mobile Number:</label><br>
+        <input type="text" id="mobile" placeholder="Enter 10-digit mobile number"><br>
+        <span id="mobileError" class="error"></span><br>
+
+        <label>Email ID:</label><br>
+        <input type="text" id="email" placeholder="Enter your email"><br>
+        <span id="emailError" class="error"></span><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div id="successMessage" style="display:none;">
+        <h2>Congratulations and Welcome!</h2>
+        <p>Your details have been submitted successfully.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

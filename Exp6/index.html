@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Operations</title>
+</head>
+<body>
+    <h2>Array Operations using JavaScript</h2>
+
+    <!-- Add elements one by one -->
+    <label>Enter element to add: </label>
+    <input type="number" id="addValue">
+    <button onclick="addElement()">Add</button>
+    <p id="arrayDisplay">Current Array: []</p>
+
+    <hr>
+
+    <!-- Remove specific element -->
+    <label>Enter element to remove: </label>
+    <input type="number" id="removeValue">
+    <button onclick="removeElement()">Remove</button>
+    <p id="removeResult"></p>
+
+    <!-- Check specific value -->
+    <label>Enter value to check: </label>
+    <input type="number" id="checkValue">
+    <button onclick="checkValue()">Check</button>
+    <p id="checkResult"></p>
+
+    <!-- Empty array -->
+    <button onclick="emptyArray()">Empty Array</button>
+    <p id="emptyResult"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

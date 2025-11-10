@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area Calculator</title>
+</head>
+<body>
+    <h2>Calculate Area</h2>
+
+    <h3>Rectangle Area</h3>
+    <label>Length:</label>
+    <input type="number" id="rectLength"><br>
+    <label>Breadth:</label>
+    <input type="number" id="rectBreadth"><br>
+    <button onclick="calcRectangle()">Calculate Rectangle Area</button>
+    <p id="rectResult"></p>
+   
+
+    <h3>Circle Area</h3>
+    <label>Radius:</label>
+    <input type="number" id="circleRadius"><br>
+    <button onclick="calcCircle()">Calculate Circle Area</button>
+    <p id="circleResult"></p>
+    <hr>
+
+    <h3>Triangle Area (Heron's Formula)</h3>
+    <label>Side a:</label>
+    <input type="number" id="sideA"><br>
+    <label>Side b:</label>
+    <input type="number" id="sideB"><br>
+    <label>Side c:</label>
+    <input type="number" id="sideC"><br>
+    <button onclick="calcTriangle()">Calculate Triangle Area</button>
+    <p id="triangleResult"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

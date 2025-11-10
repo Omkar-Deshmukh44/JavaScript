@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table Generator</title>
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+    <h1>Multiplication Table Generator</h1>
+
+
+    <h2>Using For Loop</h2>
+    <label>Enter multiplicand:</label><br>
+    <input type="number" id="forMultiplicand" placeholder="Enter number"><br>
+    <label>Enter multiplier:</label><br>
+    <input type="number" id="forMultiplier" placeholder="Enter limit"><br>
+    <button onclick="generateTableFor()">Generate Table</button>
+    <p id="forResult"></p>
+
+    <h2>Using While Loop</h2>
+    <label>Enter multiplicand:</label><br>
+    <input type="number" id="whileMultiplicand" placeholder="Enter number"><br>
+    <label>Enter multiplier:</label><br>
+    <input type="number" id="whileMultiplier" placeholder="Enter limit"><br>
+    <button onclick="generateTableWhile()">Generate Table</button>
+    <p id="whileResult"></p>
+
+    <h2>Using Do-While Loop</h2>
+    <label>Enter multiplicand:</label><br>
+    <input type="number" id="doMultiplicand" placeholder="Enter number"><br>
+    <label>Enter multiplier:</label><br>
+    <input type="number" id="doMultiplier" placeholder="Enter limit"><br>
+    <button onclick="generateTableDoWhile()">Generate Table</button>
+    <p id="doResult"></p>
+</body>
+
+</html>

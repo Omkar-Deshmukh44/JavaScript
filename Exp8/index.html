@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Homepage Background Change</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href = "style.css">
+</head>
+<body onmouseover="changeColorOnHover()">
+
+    <h1>Welcome to My Homepage</h1>
+    <p>Hover anywhere on the page or focus on the input below to change the background color.</p>
+
+    <input type="text" id="focusInput" placeholder="Click or focus here" onfocus="changeColorOnFocus()">
+    <br>
+    <button onclick="resetColor()">Reset Color</button>
+
+</body>
+</html>
